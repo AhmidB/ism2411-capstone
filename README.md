@@ -1,4 +1,5 @@
-# ISM2411 Capstone - Retail Sales Analysis
+ISM2411 Capstone - Retail Store Sales Analysis
+Author: Ahmid Badat
 
 #VideoPresentation :https://youtu.be/GuRnLfrQAFA?si=OBfoeFgo_NeDTFmW 
 
@@ -9,4 +10,6 @@
 3. Run the program: python3 capstone_ahmid.py
 4. The program saves the charts and cleaned dataset.
 
-## AI Disclosure
+# AI Disclosure
+AI Disclosure: ChatGPT was used to help brainstorm my business questions aswell at to debug and expalin errors.
+
