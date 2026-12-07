@@ -2,14 +2,14 @@
 """
 ISM2411 Capstone - Retail Store Sales Analysis
 Author: Ahmid Badat
-Date: December 7, 2026
+Date: December 6, 2026
 
 Business Questions:
 Question 1 (Categories & Revenue): Which product_category generates the most total revenue, and how does it compare to the other categories?  
 Question 2 (Seasonality): How does total revenue change by month, and which period is highest compared to the average?  
 Question 3 (Regions): Which region brings in the most total revenue, and how do order counts and average order sizes compare across regions?  
 Question 4 (Customer Segments): How does average order revenue (revenue) compare across customer_segment groups?
-AI Disclosure: ChatGPT was used 
+#AI Discloser ChatGPT was used to help brainstorm my business questions aswell at to debug and expalin errors.
 """
 
 import pandas as pd
